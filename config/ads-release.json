@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "packageName": "rad.galxy.weatherslive.accu.gpsweather.dailyapps.channels",
   "store": "galaxy",
-  "revision": 6,
+  "revision": 7,
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "banner": {
       "enabled": false,
       "unitId": "ca-app-pub-3289974964220873/9357576220"
@@ -14,12 +14,12 @@
       "unitId": "ca-app-pub-3289974964220873/2501532997"
     },
     "interstitial": {
-      "enabled": false,
+      "enabled": true,
       "unitId": "ca-app-pub-3289974964220873/3814614667",
       "minIntervalSeconds": 180
     },
     "appOpen": {
-      "enabled": false,
+      "enabled": true,
       "unitId": "ca-app-pub-3289974964220873/8044494559",
       "minIntervalSeconds": 180
     },
